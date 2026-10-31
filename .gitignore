@@ -1,0 +1,69 @@
+# ---- AI assistant / local working files (never publish) ----
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+.claude/
+.mcp.json
+AGENTS.md
+HANDOFF.md
+PROGRESS.md
+DECISIONS.md
+NOTES.md
+notes/
+docs/HANDOFF.md
+docs/PROGRESS.md
+docs/DECISIONS.md
+scratch/
+tmp/
+*.local
+*.local.*
+
+# ---- Secrets / credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# ---- OS / Windows / WSL junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+*.lnk
+~$*
+
+# ---- Editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- Dependencies / build output ----
+node_modules/
+dist/
+build/
+out/
+.next/
+.astro/
+.cache/
+.parcel-cache/
+.vercel/
+.netlify/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
