@@ -32,7 +32,7 @@ a:hover { text-decoration-thickness: 2px; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .text { display: grid; gap: 18px; align-content: start; justify-items: start; }
-.text p, .text li { max-width: 36em; }
+.text p, .text li { max-width: 36em; text-wrap: pretty; }
 ul { padding-left: 1.05em; display: grid; gap: 8px; }
 .made { color: var(--soft); font-size: 15px; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
@@ -116,8 +116,8 @@ figcaption, .graph > p { color: var(--soft); font-size: 15px; line-height: 1.5; 
 .line.lead { stroke: var(--accent); stroke-width: 3; }
 circle.lead { fill: var(--accent); }
 .graph .note.lead { fill: var(--text); font-weight: 650; }
-.bars { gap: 14px; margin-top: 10px; }
-.bars div { gap: 3px; padding: 0; border: 0; grid-template-columns: 1fr; }
+.bars { display: grid; gap: 14px; margin-top: 10px; }
+.bars div { display: grid; gap: 3px; }
 .bars dt { font-size: 15px; font-weight: 450; }
 .bars dd { display: grid; grid-template-columns: 1fr 6.4em; align-items: center; gap: 12px; font-variant-numeric: tabular-nums; }
 .bars i { display: block; height: 16px; min-width: 2px; border-radius: 0 3px 3px 0; background: var(--bar); }
@@ -217,20 +217,6 @@ circle.lead { fill: var(--accent); }
 }
 @media (max-width: 560px) { .graph text { font-size: 17px; } }
 
-/* ---- About ---- */
-.about { display: grid; gap: 56px var(--gap); padding: clamp(64px, 9vw, 140px) var(--gutter); }
-.about section { display: grid; gap: 10px; align-content: start; }
-.about h2 { font-size: clamp(32px, 3.1vw, 48px); font-weight: 600; letter-spacing: -.022em; line-height: 1.04; margin-bottom: 12px; }
-.about h3 { font-size: 20px; line-height: 1.3; letter-spacing: -.005em; }
-.about p { max-width: 34em; }
-dl { display: grid; }
-dl div { display: grid; gap: 2px 32px; padding: 14px 0; border-top: 1px solid var(--line); }
-dt { font-weight: 650; }
-@media (min-width: 900px) {
-  .about { grid-template-columns: 5fr 7fr; }
-  #skills { grid-column: 2; grid-row: 1 / span 2; }
-  dl div { grid-template-columns: 13em 1fr; }
-}
-
+/* ---- Footer ---- */
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 22px var(--gutter) 30px; border-top: 1px solid var(--line); }
 footer a { display: inline-block; padding: 8px 0; margin-right: 20px; }
