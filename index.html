@@ -3,200 +3,376 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tz-Ray Wang</title>
-  <meta name="description" content="Tz-Ray Wang, computer science student at Washington State University. Projects: Connection Recommender, the KeyPath puzzle cipher, and a fluid simulator speedup.">
-  <meta property="og:title" content="Tz-Ray Wang">
-  <meta property="og:description" content="A few things I've built. You can open and try most of them.">
+  <title>Projects by Tz-Ray Wang</title>
+  <meta name="description" content="Thirteen projects by a computer science student at Washington State University, almost all with a demo you can open.">
+  <meta property="og:title" content="Thirteen projects">
+  <meta property="og:description" content="Computer science student at Washington State University. Thirteen projects, almost all with a demo you can open.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tz-ray.github.io/portfolio/">
+  <meta property="og:image" content="https://tz-ray.github.io/portfolio/assets/img/preview.jpg">
   <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23155e75'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ETW%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="assets/img/icon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="brand" href="#top" aria-label="Tz-Ray Wang, home">Tz-Ray Wang</a>
-      <nav aria-label="Sections">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="https://github.com/Tz-Ray" target="_blank" rel="noopener">GitHub&nbsp;↗</a>
-      </nav>
-    </div>
+  <header class="top">
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="https://github.com/Tz-Ray">GitHub</a>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero wrap" id="top">
-      <h1 class="sr-only">Tz-Ray Wang</h1>
-      <p class="lede">
-        I study computer science at Washington State University.
-        Here are a few things I've built, and you can open and try most of them.
-      </p>
-      <div class="hero-links">
-        <a class="btn" href="https://github.com/Tz-Ray" target="_blank" rel="noopener">GitHub ↗</a>
+    <section class="hero" id="top">
+      <div class="intro">
+        <h1>Thirteen projects</h1>
+        <p>
+          Each object on this table is one of them. Pick one to read about it. I study computer
+          science at Washington State University.
+        </p>
+      </div>
+      <div class="table wide">
+        <img src="assets/img/table.webp" srcset="assets/img/table-960.webp 960w, assets/img/table.webp 2000w" sizes="100vw" alt="A table with thirteen objects on it, among them a drawer of contact cards, a mountain model, a watch movement, a tape machine and a small Mars lander" width="2000" height="1250" loading="lazy">
+        <nav aria-label="Projects on the table">
+          <a href="#recommender" style="left:2.1%;top:50.7%;width:14.7%;height:24.7%"><span>Connection Recommender</span></a>
+          <a href="#calendar" style="left:71.2%;top:40.9%;width:14.4%;height:15.3%"><span>Crimson Calendar</span></a>
+          <a href="#fluid" style="left:58.1%;top:37.7%;width:12.0%;height:14.5%"><span>Fluid Simulator</span></a>
+          <a href="#upset" style="left:73.8%;top:70.4%;width:18.5%;height:16.8%"><span>upset <small>bit-flip simulator</small></span></a>
+          <a href="#escapement" style="left:43%;top:48.2%;width:12.2%;height:13.3%"><span>escapement <small>operating system</small></span></a>
+          <a href="#greenhorn" class="up" style="left:76.9%;top:29.3%;width:16.1%;height:17.5%"><span>greenhorn <small>tiny neural network</small></span></a>
+          <a href="#switchback" class="up" style="left:39.8%;top:24.8%;width:17.8%;height:21.1%"><span>switchback <small>road planner</small></span></a>
+          <a href="#loadpath" class="up" style="left:59.4%;top:17.2%;width:16.7%;height:23.1%"><span>loadpath <small>steel frame checker</small></span></a>
+          <a href="#freshet" style="left:21.4%;top:47.2%;width:17.1%;height:15.0%"><span>freshet <small>flood model</small></span></a>
+          <a href="#darkhorse" style="left:40.4%;top:65.7%;width:17.8%;height:13.9%"><span>darkhorse <small>Chinese dark chess</small></span></a>
+          <a href="#keypath" style="left:16.6%;top:69%;width:21.3%;height:11.3%"><span>KeyPath <small>puzzle cipher</small></span></a>
+          <a href="#hindsight" style="left:60.2%;top:59.7%;width:14.9%;height:14.7%"><span>hindsight <small>SQL debugger</small></span></a>
+          <a href="#heirloom" class="up" style="left:85%;top:53.1%;width:12.6%;height:17.6%"><span>heirloom <small>C compiler</small></span></a>
+        </nav>
+      </div>
+      <div class="table tall">
+        <img src="assets/img/table-tall.webp" alt="A table with thirteen objects on it, among them a drawer of contact cards, a mountain model, a watch movement, a tape machine and a small Mars lander" width="1000" height="1760" loading="lazy">
+        <nav aria-label="Projects on the table">
+          <a href="#recommender" style="left:7%;top:48%;width:28.8%;height:17.4%"><span style="left:61%;top:100%">Connection Recommender</span></a>
+          <a href="#calendar" style="left:63.3%;top:25.1%;width:24.2%;height:9.0%"><span style="left:64%;top:99%">Crimson Calendar</span></a>
+          <a href="#fluid" style="left:42.1%;top:23.6%;width:20.2%;height:8.9%"><span style="left:37%;top:101%">Fluid Simulator</span></a>
+          <a href="#upset" class="up" style="left:32.5%;top:85.2%;width:34.6%;height:13.8%"><span>upset</span></a>
+          <a href="#escapement" style="left:43.6%;top:38.5%;width:22.1%;height:8.6%"><span>escapement</span></a>
+          <a href="#greenhorn" style="left:10.6%;top:23.8%;width:27.8%;height:11.2%"><span>greenhorn</span></a>
+          <a href="#switchback" class="up" style="left:50.3%;top:12.3%;width:29.2%;height:12.6%"><span>switchback</span></a>
+          <a href="#loadpath" class="up" style="left:16.7%;top:8.3%;width:27.2%;height:13.9%"><span>loadpath</span></a>
+          <a href="#freshet" style="left:10.4%;top:37.4%;width:31.2%;height:9.7%"><span style="left:77%;top:85%">freshet</span></a>
+          <a href="#darkhorse" style="left:56.7%;top:68.1%;width:35.4%;height:11.5%"><span>darkhorse</span></a>
+          <a href="#keypath" style="left:8%;top:70.1%;width:41.0%;height:9.1%"><span>KeyPath</span></a>
+          <a href="#hindsight" style="left:52.2%;top:51.7%;width:28.0%;height:10.2%"><span>hindsight</span></a>
+          <a href="#heirloom" style="left:66.6%;top:37.8%;width:22.8%;height:11.0%"><span>heirloom</span></a>
+        </nav>
       </div>
     </section>
 
-    <section class="wrap section" id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h" class="section-title">Projects</h2>
+    <div id="projects">
+      <section class="group people" aria-labelledby="g1">
+        <h2 id="g1">Built with other people</h2>
 
-      <!-- 1. Connection Recommender (current) -->
-      <article class="project">
-        <div class="project-media diagram" aria-hidden="true">
-          <ol class="flow">
-            <li><span class="step-k">You ask</span><span>“data engineer at a fintech”</span></li>
-            <li><span class="step-k">Match and rank</span><span>role, seniority, company</span></li>
-            <li><span class="step-k">Closer contacts first</span><span>recent contact, past employers in common</span></li>
-            <li><span class="step-k">AI explains the top 50</span><span>never adds new people</span></li>
-            <li class="out"><span class="step-k">Your shortlist</span><span>up to 10 people you know</span></li>
-          </ol>
-        </div>
-        <div class="project-body">
-          <div class="project-meta">
-            <span class="badge live">Live site</span>
-            <span class="badge now">Current</span>
-            <span>2026 · Team of 2</span>
+        <article class="wide-left" id="recommender">
+          <img src="assets/img/recommender.webp" srcset="assets/img/recommender-960.webp 960w, assets/img/recommender.webp 1400w" sizes="(min-width: 900px) 58vw, 100vw" alt="A wooden drawer of contact cards with five red cards pulled up" width="1400" height="1120" loading="lazy">
+          <div class="text">
+            <h3>Connection Recommender</h3>
+            <p>
+              A web app my teammate and I are building for finding the right person to contact in your own
+              LinkedIn network. You upload your LinkedIn export, say who you're looking for, and get a
+              short ranked list with reasons.
+            </p>
+            <p class="links"><a class="go" href="https://connectionrecommender.web.app">Open the app</a> <a href="https://github.com/Tz-Ray/421-Network-Connection-Recommendation-Platform">Source<span class="vh"> for Connection Recommender</span></a></p>
+            <h4>What I did</h4>
+            <ul>
+              <li>Built the search ranker, which reads a plain-English request and picks out role, seniority and company, even with typos.</li>
+              <li>Set up the AI step so Gemini only re-orders and explains the top 50 matches. It can't suggest someone you don't know.</li>
+              <li>Wrote a small server that keeps the API key private and limits how often each person can use the AI.</li>
+              <li>Built the LinkedIn importer, which keeps message counts but never the messages themselves.</li>
+            </ul>
+            <p class="made">Team of 2, in progress. A two-semester course project (CptS 421/423). The AI features are invite-only, but search works without them. React, TypeScript, Firebase, Node.js, Cloudflare Workers and Gemini.</p>
           </div>
-          <h3>Connection Recommender</h3>
-          <p class="summary">
-            A web app my teammate and I built for finding the right person to contact in your own
-            LinkedIn network. You upload your LinkedIn export, say who you're looking for, and get
-            a short ranked list with reasons.
-          </p>
-          <p class="label">What I did</p>
-          <ul class="highlights">
-            <li>Built the search ranker, which reads a plain-English request and picks out role, seniority and company, even with typos.</li>
-            <li>Set up the AI step so Gemini only re-orders and explains the top 50 matches. It can't suggest someone you don't know.</li>
-            <li>Wrote a small server that keeps the API key private and limits how often each person can use the AI.</li>
-            <li>Built the LinkedIn importer, which keeps message counts but never the messages themselves.</li>
-          </ul>
-          <p class="note">A two-semester course project (CptS 421/423). The AI features are invite-only, but search works without them.</p>
-          <ul class="tags" aria-label="Built with">
-            <li>React</li><li>TypeScript</li><li>Firebase</li><li>Node.js</li><li>Cloudflare Workers</li><li>Gemini</li>
-          </ul>
-          <div class="project-links">
-            <a class="btn primary" href="https://connectionrecommender.web.app" target="_blank" rel="noopener">Open the app ↗</a>
-            <a class="btn" href="https://github.com/Tz-Ray/421-Network-Connection-Recommendation-Platform" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. KeyPath -->
-      <article class="project">
-        <a class="project-media shot" href="https://tz-ray.github.io/keypath/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/keypath.jpg" alt="" width="1280" height="800" loading="lazy">
-        </a>
-        <div class="project-body">
-          <div class="project-meta">
-            <span class="badge live">Live site</span>
-            <span>2026 · Solo</span>
-          </div>
-          <h3>KeyPath</h3>
-          <p class="summary">
-            A puzzle cipher I made. It turns a message into the keys you'd press to type it on
-            another language's keyboard, like Chinese, Japanese, Korean or Russian. It's made to be
-            solved, not to keep secrets.
-          </p>
-          <p class="label">What I did</p>
-          <ul class="highlights">
-            <li>Wrote the engine and a command-line tool in Python, with no outside libraries.</li>
-            <li>Built its word and character tables from 10 public language datasets, and versioned them so older puzzles still decode.</li>
-            <li>Wrote over 5,000 tests for it, then rewrote it in JavaScript so it runs in the browser.</li>
-          </ul>
-          <ul class="tags" aria-label="Built with">
-            <li>Python</li><li>JavaScript</li><li>pytest</li><li>GitHub Actions</li>
-          </ul>
-          <div class="project-links">
-            <a class="btn primary" href="https://tz-ray.github.io/keypath/" target="_blank" rel="noopener">Try it ↗</a>
-            <a class="btn" href="https://github.com/Tz-Ray/keypath" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. vm3d -->
-      <article class="project">
-        <a class="project-media shot" href="https://tz-ray.github.io/vm3d-demo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/img/vm3d.jpg" alt="" width="1280" height="800" loading="lazy">
-        </a>
-        <div class="project-body">
-          <div class="project-meta">
-            <span class="badge live">Live demo</span>
-            <span>2026 · Collaboration</span>
-          </div>
-          <h3>Fluid Simulator Speedup</h3>
-          <p class="summary">
-            I worked on a collaborator's 3-D fluid-dynamics simulator, a C++ research program first
-            written in 1996. The demo plays back real output from the simulator.
-          </p>
-          <p class="label">What I did</p>
-          <ul class="highlights">
-            <li>Made each time step 3 to 5 times faster, and checked that the output stayed bit-for-bit identical.</li>
-            <li>Built a local browser app to set up runs, watch them and animate the results.</li>
-            <li>Found and fixed a bug that was quietly losing particles and throwing off the drag numbers.</li>
-          </ul>
-          <ul class="tags" aria-label="Built with">
-            <li>C++</li><li>Python</li><li>JavaScript</li>
-          </ul>
-          <div class="project-links">
-            <a class="btn primary" href="https://tz-ray.github.io/vm3d-demo/" target="_blank" rel="noopener">See the demo ↗</a>
-            <a class="btn" href="https://github.com/Tz-Ray/vm3d-demo" target="_blank" rel="noopener">Source ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <h2 class="section-title sub">Also built</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="project-meta"><span>2026 · Hackathon team</span></div>
-          <h3>Crimson Calendar</h3>
-          <p>A desktop calendar and to-do app we built in 24 hours at CrimsonCode 2026. I wrote the backend, including the part that uses Gemini to turn a goal into a suggested schedule.</p>
-          <ul class="tags" aria-label="Built with"><li>TypeScript</li><li>Electron</li><li>Express</li><li>Gemini</li></ul>
-          <a class="text-link" href="https://devpost.com/software/taskcalendarapp" target="_blank" rel="noopener">Devpost ↗</a>
         </article>
-      </div>
-    </section>
 
-    <section class="wrap section two-col" id="experience" aria-labelledby="exp-h">
-      <div>
-        <h2 id="exp-h" class="section-title">Experience</h2>
-        <div class="entry">
-          <div class="entry-head">
-            <h3>Teaching Assistant, WSU</h3>
-            <span class="when">Aug 2026 – now</span>
+        <article class="wide-right" id="calendar">
+          <div class="text">
+            <h3>Crimson Calendar</h3>
+            <p>
+              A desktop calendar and to-do app we built in 24 hours at the CrimsonCode 2026 hackathon. I
+              wrote the backend, including the part that uses Gemini to turn a goal into a suggested
+              schedule.
+            </p>
+            <p class="links"><a class="go" href="https://devpost.com/software/taskcalendarapp">See it on Devpost</a></p>
+            <p class="made">Hackathon team. TypeScript, Electron, Express and Gemini.</p>
           </div>
-          <p>CptS 302, Professional Skills in Computing and Engineering. I grade weekly assignments for a 150-student section and help students in office hours.</p>
-        </div>
-      </div>
-      <div>
-        <h2 class="section-title">Education</h2>
-        <div class="entry">
-          <div class="entry-head">
-            <h3>Washington State University</h3>
-            <span class="when">Expected Dec 2027</span>
-          </div>
-          <p>B.S. in Computer Science</p>
-        </div>
-      </div>
-    </section>
+          <img src="assets/img/calendar.webp" srcset="assets/img/calendar-960.webp 960w, assets/img/calendar.webp 1400w" sizes="(min-width: 900px) 64vw, 100vw" alt="A crimson split-flap clock showing 24:00" width="1400" height="934" loading="lazy">
+        </article>
+      </section>
 
-    <section class="wrap section" id="skills" aria-labelledby="skills-h">
-      <h2 id="skills-h" class="section-title">Skills</h2>
-      <dl class="skills">
-        <div><dt>Languages</dt><dd>Python, C++, C, JavaScript, TypeScript, SQL, HTML/CSS</dd></div>
-        <div><dt>Frameworks and runtimes</dt><dd>React, Node.js, Express, Electron</dd></div>
-        <div><dt>Tools and platforms</dt><dd>Git, GitHub Actions, Firebase, Cloudflare Workers, CMake, pytest, Playwright</dd></div>
-        <div><dt>AI dev tools</dt><dd>Claude Code, Codex, Cursor</dd></div>
-      </dl>
-    </section>
+      <article class="full fluid" id="fluid">
+        <div class="text head">
+          <h3>Fluid Simulator Speedup</h3>
+          <div>
+            <p>
+              I worked on a collaborator's 3-D fluid-dynamics simulator, a C++ research program first
+              written in 1996. The demo plays back real output from the simulator.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/vm3d-demo/">Open the demo<span class="vh"> of Fluid Simulator Speedup</span></a> <a href="https://github.com/Tz-Ray/vm3d-demo">Demo page code<span class="vh"> for Fluid Simulator Speedup</span></a></p>
+            <p class="made">Collaboration. The simulator's own code is private. C++, Python and JavaScript.</p>
+          </div>
+        </div>
+        <figure class="race">
+          <div>
+            <p class="when">Before the speedup</p>
+            <img src="assets/img/fluid-before.webp" srcset="assets/img/fluid-before-960.webp 960w, assets/img/fluid-before.webp 1568w" sizes="100vw" alt="A ball in a stream of water. The ink behind it has drifted about halfway across the picture." width="1568" height="400" loading="lazy">
+          </div>
+          <div>
+            <p class="when">After it, in the same computing time</p>
+            <img src="assets/img/fluid-after.webp" srcset="assets/img/fluid-after-960.webp 960w, assets/img/fluid-after.webp 1568w" sizes="100vw" alt="The same ball much later in the simulation. The ink trails behind it all the way across the picture." width="1568" height="400" loading="lazy">
+          </div>
+          <figcaption>
+            An illustration of how much further a simulation gets. The flow comes from a small one made for
+            this page, not from the research program. The darker the ink, the faster the water spins.
+          </figcaption>
+        </figure>
+        <div class="text">
+          <div>
+            <h4>What I did</h4>
+            <ul>
+              <li>Made each time step 3 to 5 times faster, and checked that the output stayed bit-for-bit identical.</li>
+              <li>Built a local browser app to set up runs, watch them and animate the results.</li>
+              <li>Found and fixed a bug that was quietly losing particles and throwing off the drag numbers.</li>
+            </ul>
+          </div>
+          <figure class="graph">
+            <h4>One time step of the largest test case</h4>
+            <dl class="bars"><div><dt>Before</dt><dd><i style="width:100%"></i><span>26.3 seconds</span></dd></div><div class="lead"><dt>After</dt><dd><i style="width:19.8%"></i><span>5.2 seconds</span></dd></div></dl>
+          </figure>
+        </div>
+      </article>
+
+      <section class="group mars" aria-labelledby="g2">
+        <h2 id="g2">Three projects, one Mars lander</h2>
+
+        <article class="full over upset" id="upset">
+          <img src="assets/img/upset.webp" srcset="assets/img/upset-960.webp 960w, assets/img/upset.webp 1920w" sizes="100vw" alt="Rows of magnetic memory cores on copper wires, one of them glowing" width="1920" height="1080" loading="lazy">
+          <div class="text">
+            <h3>upset</h3>
+            <p>
+              Radiation in space flips bits in memory. Here you do it yourself: all the memory a Mars
+              lander's tasks use is on the screen, you click one bit, and you see whether the lander still
+              makes it down.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/upset/">Open the demo<span class="vh"> of upset</span></a> <a href="https://github.com/Tz-Ray/upset">Source<span class="vh"> for upset</span></a></p>
+            <p class="made">Rust, WebAssembly and TypeScript.</p>
+          </div>
+        </article>
+
+        <article class="wide-right escapement" id="escapement">
+          <div class="text">
+            <h3>escapement</h3>
+            <p>
+              The small operating system that lander runs on. It decides which task gets the processor, and
+              it restarts the ones that fail. A checker walks through every state a small setup can get into
+              and compares each step with the rules.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/escapement/">Open the demo<span class="vh"> of escapement</span></a> <a href="https://github.com/Tz-Ray/escapement">Source<span class="vh"> for escapement</span></a></p>
+            <p class="made">C, C++ and RISC-V assembly.</p>
+          </div>
+          <img src="assets/img/escapement.webp" srcset="assets/img/escapement-960.webp 960w, assets/img/escapement.webp 1500w" sizes="(min-width: 900px) 64vw, 100vw" alt="Close view of a watch escapement with brass wheels, a blue spring and ruby bearings" width="1500" height="1000" loading="lazy">
+        </article>
+
+        <article class="full over greenhorn" id="greenhorn">
+          <img src="assets/img/greenhorn.webp" srcset="assets/img/greenhorn-960.webp 960w, assets/img/greenhorn.webp 1920w" sizes="100vw" alt="A small lander standing on a rocky plain on Mars, with crashed landers behind it" width="1920" height="1000" loading="lazy">
+          <div class="text">
+            <h3>greenhorn</h3>
+            <p>
+              A neural network of 18 bytes that learns to land the same ship. It crashes a lot first. You can
+              train one in your browser, then flip its bits and see how much of its brain it really needs.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/greenhorn/">Open the demo<span class="vh"> of greenhorn</span></a> <a href="https://github.com/Tz-Ray/greenhorn">Source<span class="vh"> for greenhorn</span></a></p>
+            <p class="made">Rust, TypeScript and C.</p>
+          </div>
+        </article>
+
+        <div class="results">
+          <figure class="graph">
+            <h4>One flipped bit in the lander's software</h4>
+            <p>How many landings failed out of 20,000 tries, with different protection.</p>
+            <dl class="bars"><div><dt>No protection</dt><dd><i style="width:100%"></i><span>244</span></dd></div><div><dt>Failed tasks start again</dt><dd><i style="width:39.8%"></i><span>97</span></dd></div><div><dt>Fresh memory every round</dt><dd><i style="width:11.5%"></i><span>28</span></dd></div><div class="lead"><dt>Both</dt><dd><i style="width:0%"></i><span>0</span></dd></div></dl>
+          </figure>
+          <figure class="graph">
+            <h4>Many flipped bits in the 18-byte network</h4>
+            <p>How many landings still succeed, and what three copies of the network change.</p>
+            <svg viewBox="0 0 520 290" role="img" aria-label="Line graph. With 10 flipped bits in a thousand, 63 percent of landings succeed with one copy of the network, and 98 percent with three copies that vote on each bit. With 100 in a thousand it is 2 and 26 percent."><line class="grid" x1="48" x2="506" y1="246" y2="246"/><text x="40" y="251" text-anchor="end">0</text><line class="grid" x1="48" x2="506" y1="130" y2="130"/><text x="40" y="135" text-anchor="end">50</text><line class="grid" x1="48" x2="506" y1="14" y2="14"/><text x="40" y="19" text-anchor="end">100%</text><text x="48" y="266" text-anchor="middle">1</text><text x="208.1" y="266" text-anchor="middle">5</text><text x="277" y="266" text-anchor="middle">10</text><text x="345.9" y="266" text-anchor="middle">20</text><text x="437.1" y="266" text-anchor="middle">50</text><text x="506" y="266" text-anchor="middle">100</text><text x="277" y="286" text-anchor="middle">flipped bits per thousand (log scale)</text><polyline class="line plain" points="48,23.3 208.1,65 277,99.8 345.9,153.2 437.1,213.5 506,241.4"/><polyline class="line lead" points="48,14 208.1,16.3 277,18.6 345.9,25.6 437.1,72 506,185.7"/><text class="note plain" x="277" y="153.2" text-anchor="end"><tspan x="277" dy="0">One copy,</tspan><tspan x="277" dy="17">18 bytes</tspan></text><text class="note lead" x="419" y="31.4" text-anchor="start"><tspan x="419" dy="0">Three that vote,</tspan><tspan x="419" dy="17">54 bytes</tspan></text></svg>
+          </figure>
+        </div>
+      </section>
+
+      <section class="group land" aria-labelledby="g3">
+        <h2 id="g3">Roads, rivers and buildings</h2>
+
+        <article class="full map" id="switchback">
+          <img src="assets/img/switchback.webp" srcset="assets/img/switchback-960.webp 960w, assets/img/switchback.webp 2200w" sizes="100vw" alt="A relief map with contour lines. A red road climbs from A to B in hairpins, with orange where ground is cut away and teal where it is filled. A thin black line shows today's road" width="2200" height="1238" loading="lazy">
+          <div class="text">
+            <h3>switchback</h3>
+            <p>
+              Pick two places on a mountain and a speed. It lays out a road between them that follows the
+              design manual, hairpins included, and keeps the digging as cheap as it can. Then it works out
+              what the digging on that line has to cost at the very least, so you can see how close it got.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/switchback/">Open the demo<span class="vh"> of switchback</span></a> <a href="https://github.com/Tz-Ray/switchback">Source<span class="vh"> for switchback</span></a></p>
+            <figure class="graph">
+              <h4>Earthworks and paving, Rattlesnake Grade</h4>
+              <dl class="bars"><div><dt>Today's road, built again</dt><dd><i style="width:100%"></i><span>$16.4 million</span></dd></div><div class="lead"><dt>The road it finds</dt><dd><i style="width:56.3%"></i><span>$9.2 million</span></dd></div></dl>
+            </figure>
+            <p class="made">At a second site its road costs slightly more than today's. Prices are assumptions. Heights from the U.S. Geological Survey. Rust, TypeScript and Python.</p>
+          </div>
+          <ul class="key" aria-label="Colours on the map">
+            <li><i style="background:#a4211c"></i>new road</li>
+            <li><i style="background:#23282a;height:2px"></i>today's road</li>
+            <li><i style="background:#e8913f;height:10px"></i>ground cut away</li>
+            <li><i style="background:#2f9a8c;height:10px"></i>ground filled in</li>
+          </ul>
+        </article>
+
+        <article class="frame" id="loadpath">
+          <img src="assets/img/loadpath.webp" srcset="assets/img/loadpath-960.webp 960w, assets/img/loadpath.webp 2100w" sizes="(min-width: 900px) 66vw, 100vw" alt="The steel frame of a clinic in 3-D. Many beams are blue, some are red with numbers above one, and the grey ones are not checked" width="2100" height="1090" loading="lazy">
+          <div class="text">
+            <h3>loadpath</h3>
+            <p>
+              Reads the 3-D file of a building, finds the steel frame in it, works out what rests on what, and
+              checks the steel beams and columns it can. Blue ones have plenty left, red ones carry too much
+              and grey ones weren't checked.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/loadpath/">Open the demo<span class="vh"> of loadpath</span></a> <a href="https://github.com/Tz-Ray/loadpath">Source<span class="vh"> for loadpath</span></a></p>
+            <p class="made">The loads are assumed, so this says nothing about the real clinic. It is a <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> test file by buildingSMART, coloured by loadpath. C#, .NET and WebGL.</p>
+          </div>
+        </article>
+
+        <article class="wide-left low" id="freshet">
+          <img src="assets/img/freshet.webp" srcset="assets/img/freshet-960.webp 960w, assets/img/freshet.webp 1500w" sizes="(min-width: 900px) 64vw, 100vw" alt="A river network of blue resin in a walnut slab, with brass gauges standing in it" width="1500" height="1000" loading="lazy">
+          <div class="text">
+            <h3>freshet</h3>
+            <p>
+              Works out how a storm moves through a river network, on a group of computers that are allowed to
+              fail. Kill some of them in the middle of a flood, and the answer still comes out the same, down
+              to the last bit.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/freshet/">Open the demo<span class="vh"> of freshet</span></a> <a href="https://github.com/Tz-Ray/freshet">Source<span class="vh"> for freshet</span></a></p>
+            <p class="made">Java, Kubernetes and TypeScript.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="group desk" aria-labelledby="g4">
+        <h2 id="g4">Games, languages and tools</h2>
+
+        <article class="full over darkhorse" id="darkhorse">
+          <img src="assets/img/darkhorse.webp" srcset="assets/img/darkhorse-960.webp 960w, assets/img/darkhorse.webp 1920w" sizes="100vw" alt="Wooden Chinese chess pieces on a board, most of them face down" width="1920" height="1000" loading="lazy">
+          <div class="text">
+            <h3>darkhorse</h3>
+            <p>
+              Chinese dark chess, where every piece starts face down. You play against the computer, and after
+              each turn it tells you how much was luck and how much was a mistake. On the small board it knows
+              the whole game, so those numbers are exact.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/darkhorse/">Play a game</a> <a href="https://github.com/Tz-Ray/darkhorse">Source<span class="vh"> for darkhorse</span></a></p>
+            <p class="made">Rust, TypeScript and Python.</p>
+          </div>
+        </article>
+
+        <article class="panel keypath" id="keypath">
+          <img src="assets/img/keypath.webp" srcset="assets/img/keypath-960.webp 960w, assets/img/keypath.webp 1500w" sizes="(min-width: 900px) 58vw, 100vw" alt="Keyboard keys with Chinese, Japanese, Korean, Russian and English characters, some of them red" width="1500" height="1000" loading="lazy">
+          <div class="text">
+            <h3>KeyPath</h3>
+            <p>
+              A puzzle cipher I made. It turns a message into the keys you'd press to type it on another
+              language's keyboard, like Chinese, Japanese, Korean or Russian. It's made to be solved, not to
+              keep secrets.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/keypath/">Open the demo<span class="vh"> of KeyPath</span></a> <a href="https://github.com/Tz-Ray/keypath">Source<span class="vh"> for KeyPath</span></a></p>
+            <ul>
+              <li>Wrote the engine and a command-line tool in Python, with no outside libraries.</li>
+              <li>Built its word and character tables from 10 public language datasets, and versioned them so older puzzles still decode.</li>
+              <li>Wrote over 5,000 tests for it, then rewrote it in JavaScript so it runs in the browser.</li>
+            </ul>
+            <p class="made">The source link has the browser version. The Python one isn't published.</p>
+          </div>
+        </article>
+
+        <article class="hindsight" id="hindsight">
+          <div class="text">
+            <h3>hindsight</h3>
+            <p>
+              A debugger you ask in SQL. It records everything a program does, one instruction at a time, and
+              after that a question like "why did this crash?" is a database query.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/hindsight/">Open the demo<span class="vh"> of hindsight</span></a> <a href="https://github.com/Tz-Ray/hindsight">Source<span class="vh"> for hindsight</span></a></p>
+            <p class="made">Rust, PostgreSQL and TypeScript.</p>
+          </div>
+          <figure>
+            <div class="lanes" role="img" aria-label="Timeline of 28,816 instructions over six tasks. A line runs from the flipped bit at the start to the supervisor task, which reads it later and crashes.">
+            <ol><li>kernel</li><li>world</li><li>supervisor</li><li>attitude</li><li>estimator</li><li>guidance</li></ol>
+            <div class="plot"><svg viewBox="0 0 1000 210" preserveAspectRatio="none"><path class="rail" d="M0 53.5H1000"/><path class="rail" d="M0 80.5H1000"/><path class="rail" d="M0 107.5H1000"/><path class="rail" d="M0 134.5H1000"/><path class="rail" d="M0 161.5H1000"/><path class="rail" d="M0 188.5H1000"/><path class="turns" d="M0 45.5h11.8v16h-11.8zM11.9 72.5h19.4v16h-19.4zM31.3 45.5h9.5v16h-9.5zM40.9 72.5h2.8v16h-2.8zM43.8 45.5h22.9v16h-22.9zM66.7 72.5h19.4v16h-19.4zM86.2 45.5h9.5v16h-9.5zM95.7 72.5h2.8v16h-2.8zM98.6 45.5h26.3v16h-26.3zM125 72.5h19.4v16h-19.4zM144.5 45.5h9.5v16h-9.5zM154.1 72.5h2.8v16h-2.8zM156.9 45.5h16.9v16h-16.9zM173.9 126.5h2.5v16h-2.5zM176.4 45.5h11.6v16h-11.6zM188.1 126.5h4.1v16h-4.1zM192.2 45.5h14v16h-14zM206.1 126.5h4.4v16h-4.4zM210.6 45.5h9.5v16h-9.5zM220.2 126.5h3.2v16h-3.2zM223.4 45.5h25.6v16h-25.6zM249 72.5h19.4v16h-19.4zM268.5 45.5h9.5v16h-9.5zM278.1 72.5h2.8v16h-2.8zM281 45.5h22.9v16h-22.9zM303.9 72.5h19.4v16h-19.4zM323.3 45.5h9.5v16h-9.5zM332.9 72.5h2.8v16h-2.8zM335.8 45.5h22.9v16h-22.9zM358.7 72.5h19.4v16h-19.4zM378.2 45.5h9.5v16h-9.5zM387.7 72.5h2.8v16h-2.8zM390.6 45.5h22.9v16h-22.9zM413.5 72.5h19.4v16h-19.4zM433 45.5h9.5v16h-9.5zM442.6 72.5h2.8v16h-2.8zM445.5 45.5h33.6v16h-33.6zM479.1 72.5h2.3v16h-2.3zM481.5 45.5h13.5v16h-13.5zM495 72.5h19.4v16h-19.4zM514.5 45.5h9.5v16h-9.5zM524.1 72.5h2.8v16h-2.8zM526.9 45.5h16.9v16h-16.9zM543.9 99.5h2.6v16h-2.6zM546.5 45.5h9.5v16h-9.5zM556.1 99.5h2.7v16h-2.7zM558.8 45.5h9.9v16h-9.9zM568.8 99.5h3v16h-3zM571.8 45.5h9.9v16h-9.9zM581.8 99.5h3v16h-3zM584.8 45.5h9.9v16h-9.9zM594.8 99.5h2.9v16h-2.9zM597.7 45.5h9.9v16h-9.9zM607.7 99.5h2.9v16h-2.9zM610.7 45.5h9.9v16h-9.9zM620.6 99.5h2.9v16h-2.9zM623.6 45.5h9.9v16h-9.9zM633.6 99.5h3v16h-3zM636.6 45.5h9.9v16h-9.9zM646.6 99.5h2.9v16h-2.9zM649.6 45.5h9.9v16h-9.9zM659.5 99.5h2.9v16h-2.9zM662.5 45.5h9.9v16h-9.9zM672.5 99.5h2.4v16h-2.4zM674.9 45.5h35.6v16h-35.6zM710.5 99.5h39.1v16h-39.1zM749.7 45.5h9.5v16h-9.5zM759.3 99.5h2.7v16h-2.7zM762 45.5h9.9v16h-9.9zM772 99.5h2.9v16h-2.9zM775 45.5h9.9v16h-9.9zM784.9 99.5h2.9v16h-2.9zM787.9 45.5h9.9v16h-9.9zM797.9 99.5h2.9v16h-2.9zM800.9 45.5h9.9v16h-9.9zM810.8 99.5h2.9v16h-2.9zM813.8 45.5h9.9v16h-9.9zM823.8 99.5h3v16h-3zM826.8 45.5h9.5v16h-9.5zM836.4 99.5h3.1v16h-3.1zM839.6 45.5h9.5v16h-9.5zM849.1 99.5h2.7v16h-2.7zM851.8 45.5h18v16h-18zM869.9 126.5h2.5v16h-2.5zM872.4 45.5h11.6v16h-11.6zM884.1 126.5h4.1v16h-4.1zM888.1 45.5h14v16h-14zM902.1 126.5h4.4v16h-4.4zM906.6 45.5h9.5v16h-9.5zM916.2 126.5h3.2v16h-3.2zM919.4 45.5h17.2v16h-17.2zM936.6 153.5h2.7v16h-2.7zM939.3 45.5h11.6v16h-11.6zM951 153.5h4.7v16h-4.7zM955.7 45.5h14v16h-14zM969.7 153.5h3.1v16h-3.1zM972.8 45.5h9.5v16h-9.5zM982.4 153.5h3v16h-3zM985.4 45.5h11.6v16h-11.6zM997.1 153.5h2.9v16h-2.9z"/><path class="way" d="M0 26H544.8V107.5H673.5"/><path class="stop" d="M673.5 26V210"/></svg>
+              <b class="start"></b><b style="left:54.5%"></b><b style="left:54.6%"></b><b style="left:55.7%"></b><b style="left:55.9%"></b><b style="left:57%"></b><b style="left:57%"></b><b style="left:58.3%"></b><b style="left:59.6%"></b><b style="left:60.9%"></b><b style="left:62.2%"></b><b style="left:63.5%"></b><b style="left:64.8%"></b><b style="left:66.1%"></b><b class="end" style="left:67.4%"></b>
+              <span class="a">a bit flips</span><span class="z" style="left:67.4%">crash</span></div>
+          </div>
+            <figcaption>28,816 instructions of the Mars lander and the task that ran them. The line is the way from a flipped bit to the crash it caused 7.4 milliseconds later, as the database found it.</figcaption>
+          </figure>
+        </article>
+
+        <article class="panel heirloom" id="heirloom">
+          <img src="assets/img/heirloom.webp" srcset="assets/img/heirloom-960.webp 960w, assets/img/heirloom.webp 1400w" sizes="(min-width: 900px) 58vw, 100vw" alt="A wooden box holding a smaller box, and so on, the last one locked" width="1400" height="934" loading="lazy">
+          <div class="text">
+            <h3>heirloom</h3>
+            <p>
+              A compiler for a small part of C, written in that same small part, so it can compile itself. It
+              also hides a secret that isn't written in any of its source code. The page lets you hunt for it.
+            </p>
+            <p class="links"><a class="go" href="https://tz-ray.github.io/heirloom/">Open the demo<span class="vh"> of heirloom</span></a> <a href="https://github.com/Tz-Ray/heirloom">Source<span class="vh"> for heirloom</span></a></p>
+            <p class="made">C, WebAssembly and JavaScript.</p>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <div class="about">
+      <section id="experience">
+        <h2>Experience</h2>
+        <h3>Teaching Assistant, WSU</h3>
+        <p class="made">Aug 2026 to now</p>
+        <p>
+          CptS 302, Professional Skills in Computing and Engineering. I grade weekly assignments for a
+          150-student section and help students in office hours.
+        </p>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <h3>Washington State University</h3>
+        <p class="made">Expected Dec 2027</p>
+        <p>B.S. in Computer Science</p>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl>
+          <div><dt>Languages</dt><dd>Python, C++, C, JavaScript, TypeScript, SQL, HTML/CSS</dd></div>
+          <div><dt>Frameworks and runtimes</dt><dd>React, Node.js, Express, Electron</dd></div>
+          <div><dt>Tools and platforms</dt><dd>Git, GitHub Actions, Firebase, Cloudflare Workers, CMake, pytest, Playwright</dd></div>
+          <div><dt>AI dev tools</dt><dd>Codex, Cursor</dd></div>
+        </dl>
+      </section>
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-row">
-      <p>© 2026 Tz-Ray Wang</p>
-      <p><a href="https://github.com/Tz-Ray" target="_blank" rel="noopener">github.com/Tz-Ray</a></p>
-    </div>
+  <footer>
+    <p>© 2026 Tz-Ray Wang</p>
+    <p><a href="https://github.com/Tz-Ray">GitHub</a> <a href="#top">Back to top</a></p>
   </footer>
 </body>
 </html>
