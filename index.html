@@ -30,7 +30,7 @@
       <div class="intro">
         <h1>Thirteen projects</h1>
         <p>
-          Each object on this table is one of them. Pick one to read about it.
+          Each object on this table is a project. Pick one to read about it.
         </p>
       </div>
       <div class="table wide">
@@ -80,9 +80,9 @@
           <div class="text">
             <h3>Connection Recommender</h3>
             <p>
-              A web app my teammate and I are building for finding the right person to contact in your own
-              LinkedIn network. You upload your LinkedIn export, say who you're looking for, and get a
-              short ranked list with reasons.
+              A web app my teammate and I are building that helps you find the right person to contact in your own
+              LinkedIn network. You upload your LinkedIn export, say who you're looking for, and get a short ranked
+              list with reasons.
             </p>
             <p class="links"><a class="go" href="https://connectionrecommender.web.app">Open the app</a> <a href="https://github.com/Tz-Ray/421-Network-Connection-Recommendation-Platform">Source<span class="vh"> for Connection Recommender</span></a></p>
             <h4>What I did</h4>
@@ -92,7 +92,7 @@
               <li>Wrote a small server that keeps the API key private and limits how often each person can use the AI.</li>
               <li>Built the LinkedIn importer, which keeps message counts but never the messages themselves.</li>
             </ul>
-            <p class="made">Team of 2, in progress. A two-semester course project (CptS 421/423). The AI features are invite-only, but search works without them. React, TypeScript, Firebase, Node.js, Cloudflare Workers and Gemini.</p>
+            <p class="made">Team of 2, in progress. A two-semester course project. The AI features are invite-only, but search works without them. React, TypeScript, Firebase, Node.js, Cloudflare Workers and Gemini.</p>
           </div>
         </article>
 
@@ -100,9 +100,8 @@
           <div class="text">
             <h3>Crimson Calendar</h3>
             <p>
-              A desktop calendar and to-do app we built in 24 hours at the CrimsonCode 2026 hackathon. I
-              wrote the backend, including the part that uses Gemini to turn a goal into a suggested
-              schedule.
+              A desktop calendar and to-do app we built in 24 hours at the CrimsonCode 2026 hackathon. I wrote the
+              backend, including the part that uses Gemini to turn a goal into a suggested schedule.
             </p>
             <p class="links"><a class="go" href="https://devpost.com/software/taskcalendarapp">See it on Devpost</a></p>
             <p class="made">Hackathon team. TypeScript, Electron, Express and Gemini.</p>
@@ -116,8 +115,8 @@
           <h3>Fluid Simulator Speedup</h3>
           <div>
             <p>
-              I worked on a collaborator's 3-D fluid-dynamics simulator, a C++ research program first
-              written in 1996. The demo plays back real output from the simulator.
+              I worked on a collaborator's 3-D fluid-dynamics simulator, a C++ research program first written in 1996.
+              The demo plays back real output from the simulator.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/vm3d-demo/">Open the demo<span class="vh"> of Fluid Simulator Speedup</span></a> <a href="https://github.com/Tz-Ray/vm3d-demo">Demo page code<span class="vh"> for Fluid Simulator Speedup</span></a></p>
             <p class="made">Collaboration. The simulator's own code is private. C++, Python and JavaScript.</p>
@@ -129,12 +128,12 @@
             <img src="assets/img/fluid-before.webp" srcset="assets/img/fluid-before-960.webp 960w, assets/img/fluid-before.webp 1568w" sizes="100vw" alt="A ball in a stream of water. The ink behind it has drifted about halfway across the picture." width="1568" height="400" loading="lazy">
           </div>
           <div>
-            <p class="when">After it, in the same computing time</p>
+            <p class="when">After the speedup, in the same computing time</p>
             <img src="assets/img/fluid-after.webp" srcset="assets/img/fluid-after-960.webp 960w, assets/img/fluid-after.webp 1568w" sizes="100vw" alt="The same ball much later in the simulation. The ink trails behind it all the way across the picture." width="1568" height="400" loading="lazy">
           </div>
           <figcaption>
-            An illustration of how much further a simulation gets. The flow comes from a small one made for
-            this page, not from the research program. The darker the ink, the faster the water spins.
+            An illustration of how much further a simulation gets in the same time. The pictures come from a small
+            simulation made for this page, not from the research program.
           </figcaption>
         </figure>
         <div class="text">
@@ -161,9 +160,8 @@
           <div class="text">
             <h3>upset</h3>
             <p>
-              Radiation in space flips bits in memory. Here you do it yourself: all the memory a Mars
-              lander's tasks use is on the screen, you click one bit, and you see whether the lander still
-              makes it down.
+              Radiation in space flips bits in memory. Here you get to do it yourself. The screen shows the memory of
+              the programs that fly a Mars lander. Click a bit to flip it, and see whether it still lands safely.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/upset/">Open the demo<span class="vh"> of upset</span></a> <a href="https://github.com/Tz-Ray/upset">Source<span class="vh"> for upset</span></a></p>
             <p class="made">Rust, WebAssembly and TypeScript.</p>
@@ -174,9 +172,9 @@
           <div class="text">
             <h3>escapement</h3>
             <p>
-              The small operating system that lander runs on. It decides which task gets the processor, and
-              it restarts the ones that fail. A checker walks through every state a small setup can get into
-              and compares each step with the rules.
+              The small operating system the Mars lander runs on. It decides which task gets the processor, and it
+              restarts the ones that fail. For setups with only a few tasks, a separate checker goes through every
+              state the system can reach, to make sure it never breaks its own rules.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/escapement/">Open the demo<span class="vh"> of escapement</span></a> <a href="https://github.com/Tz-Ray/escapement">Source<span class="vh"> for escapement</span></a></p>
             <p class="made">C, C++ and RISC-V assembly.</p>
@@ -189,8 +187,9 @@
           <div class="text">
             <h3>greenhorn</h3>
             <p>
-              A neural network of 18 bytes that learns to land the same ship. It crashes a lot first. You can
-              train one in your browser, then flip its bits and see how much of its brain it really needs.
+              An 18-byte neural network that learns to fly the same lander. It crashes a lot before it gets the hang
+              of it. You can train one in your browser, then flip its bits and see how much of its brain it really
+              needs.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/greenhorn/">Open the demo<span class="vh"> of greenhorn</span></a> <a href="https://github.com/Tz-Ray/greenhorn">Source<span class="vh"> for greenhorn</span></a></p>
             <p class="made">Rust, TypeScript and C.</p>
@@ -199,13 +198,13 @@
 
         <div class="results">
           <figure class="graph">
-            <h4>One flipped bit in the lander's software</h4>
-            <p>How many landings failed out of 20,000 tries, with different protection.</p>
-            <dl class="bars"><div><dt>No protection</dt><dd><i style="width:100%"></i><span>244</span></dd></div><div><dt>Failed tasks start again</dt><dd><i style="width:39.8%"></i><span>97</span></dd></div><div><dt>Fresh memory every round</dt><dd><i style="width:11.5%"></i><span>28</span></dd></div><div class="lead"><dt>Both</dt><dd><i style="width:0%"></i><span>0</span></dd></div></dl>
+            <h4>One flipped bit in the lander's memory</h4>
+            <p>Failed landings out of 20,000 tries, by type of protection.</p>
+            <dl class="bars"><div><dt>No protection</dt><dd><i style="width:100%"></i><span>244</span></dd></div><div><dt>Failed tasks restarted</dt><dd><i style="width:39.8%"></i><span>97</span></dd></div><div><dt>Memory reset each time a task runs</dt><dd><i style="width:11.5%"></i><span>28</span></dd></div><div class="lead"><dt>Both</dt><dd><i style="width:0%"></i><span>0</span></dd></div></dl>
           </figure>
           <figure class="graph">
             <h4>Many flipped bits in the 18-byte network</h4>
-            <p>How many landings still succeed, and what three copies of the network change.</p>
+            <p>How many landings still succeed with one copy of the network, and with three that vote on each bit.</p>
             <svg viewBox="0 0 520 290" role="img" aria-label="Line graph. With 10 flipped bits in a thousand, 63 percent of landings succeed with one copy of the network, and 99 percent with three copies that vote on each bit. With 100 in a thousand it is 2 and 28 percent."><line class="grid" x1="48" x2="506" y1="246" y2="246"/><text x="40" y="251" text-anchor="end">0</text><line class="grid" x1="48" x2="506" y1="130" y2="130"/><text x="40" y="135" text-anchor="end">50</text><line class="grid" x1="48" x2="506" y1="14" y2="14"/><text x="40" y="19" text-anchor="end">100%</text><text x="48" y="266" text-anchor="middle">1</text><text x="208.1" y="266" text-anchor="middle">5</text><text x="277" y="266" text-anchor="middle">10</text><text x="345.9" y="266" text-anchor="middle">20</text><text x="437.1" y="266" text-anchor="middle">50</text><text x="506" y="266" text-anchor="middle">100</text><text x="277" y="286" text-anchor="middle">flipped bits per thousand (log scale)</text><polyline class="line plain" points="48,23.3 208.1,62.7 277,99.8 345.9,153.2 437.1,220.5 506,241.4"/><polyline class="line lead" points="48,14 208.1,14 277,16.3 345.9,25.6 437.1,83.6 506,181"/><text class="note plain" x="277" y="153.2" text-anchor="end"><tspan x="277" dy="0">One copy,</tspan><tspan x="277" dy="17">18 bytes</tspan></text><text class="note lead" x="419" y="31.4" text-anchor="start"><tspan x="419" dy="0">Three that vote,</tspan><tspan x="419" dy="17">54 bytes</tspan></text></svg>
           </figure>
         </div>
@@ -219,18 +218,19 @@
           <div class="text">
             <h3>switchback</h3>
             <p>
-              Pick two places on a mountain and a speed. It lays out a road between them that follows the
-              design manual, hairpins included, and keeps the digging as cheap as it can. Then it works out
-              what the digging on that line has to cost at the very least, so you can see how close it got.
+              Pick two places on a mountain and a speed, and it lays out a road between them. It finds the hairpins by
+              itself, keeps to the main rules of Washington State's road design manual, and makes digging and paving
+              as cheap as it can. Then it works out the lowest possible cost of the digging on that route, so you can
+              see how close it got.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/switchback/">Open the demo<span class="vh"> of switchback</span></a> <a href="https://github.com/Tz-Ray/switchback">Source<span class="vh"> for switchback</span></a></p>
             <figure class="graph">
               <h4>Earthworks and paving, Rattlesnake Grade</h4>
-              <dl class="bars"><div><dt>Today's road, built again</dt><dd><i style="width:100%"></i><span>$16.4 million</span></dd></div><div class="lead"><dt>The road it finds</dt><dd><i style="width:56.3%"></i><span>$9.2 million</span></dd></div></dl>
+              <dl class="bars"><div><dt>Today's road, rebuilt</dt><dd><i style="width:100%"></i><span>$16.4 million</span></dd></div><div class="lead"><dt>The road it finds</dt><dd><i style="width:56.3%"></i><span>$9.2 million</span></dd></div></dl>
             </figure>
-            <p class="made">At a second site its road costs slightly more than today's. Prices are assumptions. Heights from the U.S. Geological Survey. Rust, TypeScript and Python.</p>
+            <p class="made">It doesn't always win: at a second site, its road costs slightly more than today's. Prices are assumed. Elevation data from the U.S. Geological Survey. Rust, TypeScript and Python.</p>
           </div>
-          <ul class="key" aria-label="Colours on the map">
+          <ul class="key" aria-label="Colors on the map">
             <li><i style="background:#a4211c"></i>new road</li>
             <li><i style="background:#23282a;height:2px"></i>today's road</li>
             <li><i style="background:#e8913f;height:10px"></i>ground cut away</li>
@@ -239,16 +239,16 @@
         </article>
 
         <article class="frame" id="loadpath">
-          <img src="assets/img/loadpath.webp" srcset="assets/img/loadpath-960.webp 960w, assets/img/loadpath.webp 2100w" sizes="(min-width: 900px) 66vw, 100vw" alt="The steel frame of a clinic in 3-D. Many beams are blue, some are red with numbers above one, and the grey ones are not checked" width="2100" height="1090" loading="lazy">
+          <img src="assets/img/loadpath.webp" srcset="assets/img/loadpath-960.webp 960w, assets/img/loadpath.webp 2100w" sizes="(min-width: 900px) 66vw, 100vw" alt="The steel frame of a clinic in 3-D. Many beams are blue, some are red with numbers above one, and the gray ones are not checked" width="2100" height="1090" loading="lazy">
           <div class="text">
             <h3>loadpath</h3>
             <p>
-              Reads the 3-D file of a building, finds the steel frame in it, works out what rests on what, and
-              checks the steel beams and columns it can. Blue ones have plenty left, red ones carry too much
-              and grey ones weren't checked.
+              Reads a 3-D model of a building, finds the steel frame in it and works out what rests on what. Then it
+              checks whether the beams and columns can carry their loads. Blue ones have strength to spare, red ones
+              carry too much, and gray ones weren't checked.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/loadpath/">Open the demo<span class="vh"> of loadpath</span></a> <a href="https://github.com/Tz-Ray/loadpath">Source<span class="vh"> for loadpath</span></a></p>
-            <p class="made">The loads are assumed, so this says nothing about the real clinic. It is a <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> test file by buildingSMART, coloured by loadpath. C#, .NET and WebGL.</p>
+            <p class="made">The building is a clinic from a test file by buildingSMART (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), colored by loadpath. The loads are assumed, so this says nothing about the real building. C#, .NET and WebGL.</p>
           </div>
         </article>
 
@@ -257,9 +257,9 @@
           <div class="text">
             <h3>freshet</h3>
             <p>
-              Works out how a storm moves through a river network, on a group of computers that are allowed to
-              fail. Kill some of them in the middle of a flood, and the answer still comes out the same, down
-              to the last bit.
+              Works out how a storm moves through a river network, on a group of computers that are allowed to fail.
+              Kill some of them in the middle of a flood, and the answer still comes out the same, down to the last
+              bit.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/freshet/">Open the demo<span class="vh"> of freshet</span></a> <a href="https://github.com/Tz-Ray/freshet">Source<span class="vh"> for freshet</span></a></p>
             <p class="made">Java, Kubernetes and TypeScript.</p>
@@ -275,9 +275,9 @@
           <div class="text">
             <h3>darkhorse</h3>
             <p>
-              Chinese dark chess, where every piece starts face down. You play against the computer, and after
-              each turn it tells you how much was luck and how much was a mistake. On the small board it knows
-              the whole game, so those numbers are exact.
+              Chinese dark chess, where every piece starts face down. You play against the computer, and after each
+              turn it tells you how much of the result so far came down to luck and how much to mistakes. There's also
+              a small board that it can solve completely, so the numbers there are exact.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/darkhorse/">Play a game</a> <a href="https://github.com/Tz-Ray/darkhorse">Source<span class="vh"> for darkhorse</span></a></p>
             <p class="made">Rust, TypeScript and Python.</p>
@@ -289,17 +289,16 @@
           <div class="text">
             <h3>KeyPath</h3>
             <p>
-              A puzzle cipher I made. It turns a message into the keys you'd press to type it on another
-              language's keyboard, like Chinese, Japanese, Korean or Russian. It's made to be solved, not to
-              keep secrets.
+              A puzzle cipher I made. It turns a message into the keys you'd press to type it on another language's
+              keyboard, like Chinese, Japanese, Korean or Russian. It's made to be solved, not to keep secrets.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/keypath/">Open the demo<span class="vh"> of KeyPath</span></a> <a href="https://github.com/Tz-Ray/keypath">Source<span class="vh"> for KeyPath</span></a></p>
             <ul>
               <li>Wrote the engine and a command-line tool in Python, with no outside libraries.</li>
-              <li>Built its word and character tables from 10 public language datasets, and versioned them so older puzzles still decode.</li>
+              <li>Built its word and character tables from 10 public language datasets, and kept the old versions so older puzzles can still be decoded.</li>
               <li>Wrote over 5,000 tests for it, then rewrote it in JavaScript so it runs in the browser.</li>
             </ul>
-            <p class="made">The source link has the browser version. The Python one isn't published.</p>
+            <p class="made">Only the browser version's source is public.</p>
           </div>
         </article>
 
@@ -307,20 +306,20 @@
           <div class="text">
             <h3>hindsight</h3>
             <p>
-              A debugger you ask in SQL. It records everything a program does, one instruction at a time, and
-              after that a question like "why did this crash?" is a database query.
+              A debugger you query with SQL. It records everything a program does, one instruction at a time, so you
+              can answer a question like "why did this crash?" with a database query.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/hindsight/">Open the demo<span class="vh"> of hindsight</span></a> <a href="https://github.com/Tz-Ray/hindsight">Source<span class="vh"> for hindsight</span></a></p>
             <p class="made">Rust, PostgreSQL and TypeScript.</p>
           </div>
           <figure>
-            <div class="lanes" role="img" aria-label="Timeline of 28,814 instructions over six tasks. A line runs from the flipped bit at the start to the supervisor task, which reads it later and crashes.">
+            <div class="lanes" role="img" aria-label="Timeline of 28,814 instructions from the lander's software in six rows, one for the kernel and five for tasks. A line runs from the flipped bit at the start to the supervisor task, which reads it later and crashes.">
             <ol><li>kernel</li><li>world</li><li>supervisor</li><li>attitude</li><li>estimator</li><li>guidance</li></ol>
             <div class="plot"><svg viewBox="0 0 1000 210" preserveAspectRatio="none"><path class="rail" d="M0 53.5H1000"/><path class="rail" d="M0 80.5H1000"/><path class="rail" d="M0 107.5H1000"/><path class="rail" d="M0 134.5H1000"/><path class="rail" d="M0 161.5H1000"/><path class="rail" d="M0 188.5H1000"/><path class="turns" d="M0 45.5h11.8v16h-11.8zM11.9 72.5h19.4v16h-19.4zM31.3 45.5h9.5v16h-9.5zM40.9 72.5h2.8v16h-2.8zM43.8 45.5h22.9v16h-22.9zM66.7 72.5h19.4v16h-19.4zM86.2 45.5h9.5v16h-9.5zM95.7 72.5h2.8v16h-2.8zM98.6 45.5h26.3v16h-26.3zM125 72.5h19.4v16h-19.4zM144.5 45.5h9.5v16h-9.5zM154.1 72.5h2.8v16h-2.8zM156.9 45.5h16.9v16h-16.9zM173.9 126.5h2.5v16h-2.5zM176.4 45.5h11.6v16h-11.6zM188.1 126.5h4.1v16h-4.1zM192.2 45.5h14v16h-14zM206.1 126.5h4.4v16h-4.4zM210.6 45.5h9.5v16h-9.5zM220.2 126.5h3.2v16h-3.2zM223.4 45.5h25.6v16h-25.6zM249 72.5h19.4v16h-19.4zM268.5 45.5h9.5v16h-9.5zM278.1 72.5h2.8v16h-2.8zM281 45.5h22.9v16h-22.9zM303.9 72.5h19.4v16h-19.4zM323.3 45.5h9.5v16h-9.5zM332.9 72.5h2.8v16h-2.8zM335.8 45.5h22.9v16h-22.9zM358.7 72.5h19.4v16h-19.4zM378.2 45.5h9.5v16h-9.5zM387.7 72.5h2.8v16h-2.8zM390.6 45.5h22.9v16h-22.9zM413.5 72.5h19.4v16h-19.4zM433 45.5h9.5v16h-9.5zM442.6 72.5h2.8v16h-2.8zM445.5 45.5h33.6v16h-33.6zM479.1 72.5h2.3v16h-2.3zM481.5 45.5h13.5v16h-13.5zM495 72.5h19.4v16h-19.4zM514.5 45.5h9.5v16h-9.5zM524.1 72.5h2.8v16h-2.8zM526.9 45.5h16.9v16h-16.9zM543.9 99.5h2.6v16h-2.6zM546.5 45.5h9.5v16h-9.5zM556.1 99.5h2.7v16h-2.7zM558.8 45.5h9.9v16h-9.9zM568.8 99.5h3v16h-3zM571.8 45.5h9.9v16h-9.9zM581.8 99.5h3v16h-3zM584.8 45.5h9.9v16h-9.9zM594.8 99.5h2.9v16h-2.9zM597.7 45.5h9.9v16h-9.9zM607.7 99.5h2.9v16h-2.9zM610.7 45.5h9.9v16h-9.9zM620.6 99.5h2.9v16h-2.9zM623.6 45.5h9.9v16h-9.9zM633.6 99.5h3v16h-3zM636.6 45.5h9.9v16h-9.9zM646.6 99.5h2.9v16h-2.9zM649.6 45.5h9.9v16h-9.9zM659.5 99.5h2.9v16h-2.9zM662.5 45.5h9.9v16h-9.9zM672.5 99.5h2.4v16h-2.4zM674.9 45.5h35.6v16h-35.6zM710.5 99.5h39.1v16h-39.1zM749.7 45.5h9.5v16h-9.5zM759.3 99.5h2.7v16h-2.7zM762 45.5h9.9v16h-9.9zM772 99.5h2.9v16h-2.9zM775 45.5h9.9v16h-9.9zM784.9 99.5h2.9v16h-2.9zM787.9 45.5h9.9v16h-9.9zM797.9 99.5h2.9v16h-2.9zM800.9 45.5h9.9v16h-9.9zM810.8 99.5h2.9v16h-2.9zM813.8 45.5h9.9v16h-9.9zM823.8 99.5h3v16h-3zM826.8 45.5h9.5v16h-9.5zM836.4 99.5h3.1v16h-3.1zM839.6 45.5h9.5v16h-9.5zM849.1 99.5h2.7v16h-2.7zM851.8 45.5h18v16h-18zM869.9 126.5h2.5v16h-2.5zM872.4 45.5h11.6v16h-11.6zM884.1 126.5h4.1v16h-4.1zM888.1 45.5h14v16h-14zM902.1 126.5h4.4v16h-4.4zM906.6 45.5h9.5v16h-9.5zM916.2 126.5h3.2v16h-3.2zM919.4 45.5h17.2v16h-17.2zM936.6 153.5h2.7v16h-2.7zM939.3 45.5h11.6v16h-11.6zM951 153.5h4.7v16h-4.7zM955.7 45.5h14v16h-14zM969.7 153.5h3.1v16h-3.1zM972.8 45.5h9.5v16h-9.5zM982.4 153.5h3v16h-3zM985.4 45.5h11.6v16h-11.6zM997.1 153.5h2.9v16h-2.9z"/><path class="way" d="M0 26H544.8V107.5H673.5"/><path class="stop" d="M673.5 26V210"/></svg>
               <b class="start"></b><b style="left:54.5%"></b><b style="left:54.6%"></b><b style="left:55.7%"></b><b style="left:55.9%"></b><b style="left:57%"></b><b style="left:57%"></b><b style="left:58.3%"></b><b style="left:59.6%"></b><b style="left:60.9%"></b><b style="left:62.2%"></b><b style="left:63.5%"></b><b style="left:64.8%"></b><b style="left:66.1%"></b><b class="end" style="left:67.4%"></b>
               <span class="a">a bit flips</span><span class="z" style="left:67.4%">crash</span></div>
           </div>
-            <figcaption>28,814 instructions of the Mars lander and the task that ran them. The line is the way from a flipped bit to the crash it caused 7.4 milliseconds later, as the database found it.</figcaption>
+            <figcaption>28,814 instructions from the Mars lander's software, with a row for each part that ran them. The line traces a flipped bit to the crash it caused 7.4 milliseconds later. A database query found that path.</figcaption>
           </figure>
         </article>
 
@@ -329,8 +328,8 @@
           <div class="text">
             <h3>heirloom</h3>
             <p>
-              A compiler for a small part of C, written in that same small part, so it can compile itself. It
-              also hides a secret that isn't written in any of its source code. The page lets you hunt for it.
+              A compiler for a small part of C, written in that same small part, so it can compile itself. It also
+              hides a secret that isn't written in any of its source code. You can hunt for it in the demo.
             </p>
             <p class="links"><a class="go" href="https://tz-ray.github.io/heirloom/">Open the demo<span class="vh"> of heirloom</span></a> <a href="https://github.com/Tz-Ray/heirloom">Source<span class="vh"> for heirloom</span></a></p>
             <p class="made">C, WebAssembly and JavaScript.</p>
